@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MR K Funds</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  text-align: center;
+}
+header {
+  padding: 40px 20px;
+}
+h1 {
+  color: gold;
+  font-size: 36px;
+}
+p.tagline {
+  font-size: 16px;
+  color: #ccc;
+}
+.button {
+  display: inline-block;
+  margin: 20px;
+  padding: 12px 25px;
+  background: gold;
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.section {
+  padding: 30px 20px;
+}
+.card {
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 400px;
+}
+footer {
+  padding: 20px;
+  font-size: 12px;
+  color: #777;
+}
+</style>
+</head>
+<body><header>
+  <img src="logo.png" alt="MR K Funds Logo" style="width:120px;margin-bottom:20px;">
+  <h1>MR K Funds</h1>
+  <p class="tagline">From Retail Trader to Funded Professional</p>
+  <a href="https://wa.me/2347082239005" class="button">Start Here - WhatsApp</a>
+</header><div class="section">
+  <h2>What I Offer</h2>
+  <div class="card">
+    <h3>Consultation</h3>
+    <p>Personal session to guide you through prop firm challenges.</p>
+  </div>
+  <div class="card">
+    <h3>Mentorship</h3>
+    <p>Step-by-step system to help you get funded.</p>
+  </div>
+  <div class="card">
+    <h3>VIP Coaching</h3>
+    <p>Advanced guidance with direct access and trade reviews.</p>
+  </div>
+</div><div class="section">
+  <h2>Why Choose Me</h2>
+  <p>Structured strategy • Risk management • Real mentorship • Proven approach</p>
+</div><div class="section">
+  <h2>Proof</h2>
+  <p>FundingPips Certification • Trade Results • Testimonials</p>
+</div><footer>
+  © 2026 MR K Funds. All rights reserved.
+</footer></body>
+</html>
